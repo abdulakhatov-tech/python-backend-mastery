@@ -1,9 +1,11 @@
-car = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1964
-}  
+ustun_nomlari = ['name', 'salary', 'job']
 
-car['color'] = 'white'
+qatorlar = [
+	('Alice', 180_000, 'project manager'),
+	('Bob', 99_000, 'data scients'),
+	('Frank', 87_000, 'backend developer')
+]
 
-print(car)
+db = [dict(zip(ustun_nomlari, row)) for row in qatorlar]
+
+print(db)
