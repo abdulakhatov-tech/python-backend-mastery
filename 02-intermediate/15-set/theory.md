@@ -9,21 +9,47 @@ A set is a collection which is unordered, unchangeable, and unindexed
 **Note**: Set items are unchangeable, but you can remove items and add new items.
 
 ---
+## Quick recap
 
 ```python
-fruits = {"apple", "orange", "banana", "cocount"}
+fruits = {"apple", "orange", "banana"}
 
-print(dir(fruits)) # shows all the methods available for set data type
-print(help(fruits)) # shows all the methods available for set data type with description
-print(len(fruits)) # shows the length of the set
-print('apple' in fruits) # checks if apple is in the set and returns true or false
+# General operations
+print(dir(fruits))       # Lists available methods and attributes
+print(help(fruits))      # Shows documentation
+print(len(fruits))       # Returns the number of elements
+print("apple" in fruits) # Checks whether an element exists
 
-fruits.add('grape') # adds grape to the set
-fruits.remove('banana') # removes banana from the set
-fruits.pop() # removes a random element from the set
-fruits.discard('kiwi') # removes kiwi from the set if it exists, otherwise does nothing
-fruits.clear() # clears the set
-newFruits = fruits.copy() # creates a copy of the set
+# Adding and removing
+fruits.add("grape")      # Adds an element
+fruits.update({"kiwi"})  # Adds multiple elements
+fruits.remove("banana") # Removes an element (KeyError if missing)
+fruits.discard("kiwi")  # Removes an element (no error if missing)
+fruits.pop()             # Removes and returns an arbitrary element
+fruits.clear()           # Removes all elements
+
+# Copying
+new_fruits = fruits.copy()  # Creates a shallow copy
+
+# Set operations (return new sets)
+a = {1, 2, 3}
+b = {3, 4, 5}
+
+a.union(b)                    # All elements from both sets
+a.intersection(b)             # Common elements
+a.difference(b)                # Elements in a but not b
+a.symmetric_difference(b)     # Elements in either set, but not both
+
+# Set comparison
+a.isdisjoint(b)  # True if sets have no common elements
+a.issubset(b)    # True if a is a subset of b
+a.issuperset(b)  # True if a is a superset of b
+
+# In-place set operations (modify the original set)
+a.update(b)                       # Adds elements from b
+a.intersection_update(b)          # Keeps only common elements
+a.difference_update(b)            # Removes elements found in b
+a.symmetric_difference_update(b)  # Keeps elements found in only one set
 ```
 
 Example - 1 -> **True == 1**
