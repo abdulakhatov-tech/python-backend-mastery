@@ -63,7 +63,7 @@ a = "a" # kuchli dinamik
     #The same objects
     ```
 
-- Conversely **immutable objects (o'zgarmas)** can't change after their creation. Examples of immutable types: integer, float, string, typle.
+- Conversely **immutable objects (o'zgarmas)** can't change after their creation. Examples of immutable types: integer, float, string, tuple.
     ```python
     tuple = (1, 2, 3)
     id1 = id(tuple) # 140001
@@ -79,7 +79,5 @@ a = "a" # kuchli dinamik
 
     # Different object!
     ```
-
-
 
 ![alt text](images/image-1.png)

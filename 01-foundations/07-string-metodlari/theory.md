@@ -81,7 +81,6 @@
     print(txt8.format(name='Jack', age=20)) # My name is Jack. I'm 20 years old.
     print(txt8_2.format('Jack', 20)) # My name is Jack. I'm 20 years old.
     print(txt8_3.format('Jack', 20)) # My name is Jack. I'm 20 years old.
-    print(txt8_3.format('Jack', 20)) # My name is Jack. I'm 20 years old.
     print(txt8_4.format(price=49)) # My name is Jack. I'm 20 years old.
     ```
 
@@ -186,7 +185,7 @@
     print(txt17_2.isupper()) # True
     ```
 
-### 18. isnumeric()()
+### 18. isnumeric()
 - Returns True if all the characters are numeric (0-9), otherwise False.
 
     ```python

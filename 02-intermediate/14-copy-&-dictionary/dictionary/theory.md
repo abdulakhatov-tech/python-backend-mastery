@@ -99,7 +99,7 @@ print(car) # {'brand': 'Ford', 'model': 'Mustang', 'year': 1964, 'color': 'white
         "year": 1964
     }
 
-    x = car.get('model') # 1964
+    x = car.get('model') # Mustang
     x = car.get('models') # None
     ```
 
@@ -120,9 +120,9 @@ print(car) # {'brand': 'Ford', 'model': 'Mustang', 'year': 1964, 'color': 'white
 
     ```python
     car = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1964
+        "brand": "Ford",
+        "model": "Mustang",
+        "year": 1964
     }
 
     x = car.items()
@@ -135,9 +135,9 @@ print(car) # {'brand': 'Ford', 'model': 'Mustang', 'year': 1964, 'color': 'white
 
     ```python
     car = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1964
+        "brand": "Ford",
+        "model": "Mustang",
+        "year": 1964
     }
 
     x = car.keys()
@@ -183,7 +183,7 @@ print(car) # {'brand': 'Ford', 'model': 'Mustang', 'year': 1964, 'color': 'white
 
     x = car.pop('models')
 
-    print(x) # KeyError: 'models's
+    print(x) # KeyError: 'models's'
     print(car) # {'brand': 'Ford', 'model': 'Mustang', 'year': 1964}
     ```
 
@@ -237,9 +237,9 @@ print(car) # {'brand': 'Ford', 'model': 'Mustang', 'year': 1964, 'color': 'white
 
     ```python
     car = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1964
+        "brand": "Ford",
+        "model": "Mustang",
+        "year": 1964
     }
 
     x = car.setdefault("color", "white")

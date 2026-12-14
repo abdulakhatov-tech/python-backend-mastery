@@ -1,7 +1,7 @@
 # Funksiyalar
 
 - Yozgan kodlarimizni guruhlash uchun ishlatiladi.
-- Qiymat qaytaradigan va qiymat qaytarmaydigan funksiya turlari bor
+- Qiymat qaytaradigan va qiymat qaytarmasdan shunchaki amal bajaradigan funksiya turlari bor
 - Funksiyaning o'zining default qiymati None ga teng
 
 ### Example - 1

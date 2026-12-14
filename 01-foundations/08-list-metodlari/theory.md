@@ -10,7 +10,7 @@
 
     print(fruits) # ['apple', 'banana', 'cherry', 'orange']
 
-    Example 2
+    # Example 2
     a = ['apple', 'banana', 'cherry']
     b = ["Ford", "BMW", "Volvo"]
     a.append(b)

@@ -82,7 +82,7 @@ a = 1
 
 Agar 2ta joydagi funksiyalar a o’zgaruvchiga bir vaqtda (paralel) murojat qilmoqchi bo’lsa. Bu holatda muammo yuzaga keladi. Ular bir biri bilan kelisha olmay qoladi. Shuning oldini olish uchun, bittasi ishlatayotgan vaqtda a o’zgaruvchini bloklab qo’yadi. Qolganlari kutib turadi ishlatib bo’lishini. Anyan shu holatni oldini olish uchun **GIL - Global Interpreter Lock** o’ylab topilgan.
 
-Pythonda xotira boshqaruvchi avtomatik, dinamik holatda o’zi boshqaradi. Qanday boshqaradi? **Arena**’larga bo’ladi. **Arena**’larning ichida **Pool**’lar bo’ladi. **Pool**’ning ichida **Block**’lar bo’ladi. **Pool**’larning ham 3 xil turi mavjud: **used**, **full**, **empty**. **Block**’larning ham turlari mavjud: **untouched**, **free**, **allocated**.
+Pythonda xotira boshqaruvi avtomatik, dinamik holatda o’zi boshqaradi. Qanday boshqaradi? **Arena**’larga bo’ladi. **Arena**’larning ichida **Pool**’lar bo’ladi. **Pool**’ning ichida **Block**’lar bo’ladi. **Pool**’larning ham 3 xil turi mavjud: **used**, **full**, **empty**. **Block**’larning ham turlari mavjud: **untouched**, **free**, **allocated**.
 
 Yozgan kolarimiz **doimiy xotira**dan joy oladi. O’zgaruvchilarimiz **aperativ xotira(tezkor xotira | RAM)** dan joy oladi. 
 

@@ -16,6 +16,7 @@ print(b) # [1, 2, 3, 4]
 # Chunki
 print(id(a)) # 4344620480
 print(id(b)) # 4344620480
+
 print(id(a) == id(b)) # True
 ```
 
