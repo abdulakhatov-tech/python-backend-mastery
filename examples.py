@@ -1,15 +1,13 @@
-def try_generator(y):
-    n = y
-    n += 1
-    print("Performed addition")
-    yield n
+a = 4
 
-    n *= 2
-    print("Performed multiplication")
-    yield n
+def f1():
+    print(a)
 
-result = try_generator(5)
+f1()
 
-print(next(result))
-print(next(result))
+def f2():
+    global a
+    print(a) # 4
+    a+=1
 
+f2()
