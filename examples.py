@@ -1,11 +1,15 @@
-ustun_nomlari = ['name', 'salary', 'job']
+def try_generator(y):
+    n = y
+    n += 1
+    print("Performed addition")
+    yield n
 
-qatorlar = [
-	('Alice', 180_000, 'project manager'),
-	('Bob', 99_000, 'data scients'),
-	('Frank', 87_000, 'backend developer')
-]
+    n *= 2
+    print("Performed multiplication")
+    yield n
 
-db = [dict(zip(ustun_nomlari, row)) for row in qatorlar]
+result = try_generator(5)
 
-print(db)
+print(next(result))
+print(next(result))
+
