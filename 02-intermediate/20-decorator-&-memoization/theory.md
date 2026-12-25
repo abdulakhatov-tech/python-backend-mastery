@@ -1,0 +1,1 @@
+![Quiz test](images/image-2.png)
