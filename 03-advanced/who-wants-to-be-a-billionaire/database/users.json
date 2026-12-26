@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Nodirjon",
+        "played": 3,
+        "best_score": 2
+    },
+    {
+        "name": "Akmal",
+        "played": 4,
+        "best_score": 4
+    },
+    {
+        "name": "Islom",
+        "played": 5,
+        "best_score": 8
+    },
+    {
+        "name": "Jack",
+        "played": 3,
+        "best_score": 8
+    },
+    {
+        "name": "John",
+        "played": 2,
+        "best_score": 10
+    },
+    {
+        "name": "Alex",
+        "played": 2,
+        "best_score": 10
+    }
+]

@@ -1,0 +1,212 @@
+[
+    {
+        "question": "Python dasturlash tilining asoschisi kim?",
+        "answers": [
+            {
+                "key": "Guido van Rossum",
+                "isTrue": true
+            },
+            {
+                "key": "James Gosling",
+                "isTrue": false
+            },
+            {
+                "key": "Bjarne Stroustrup",
+                "isTrue": false
+            },
+            {
+                "key": "Dennis Ritchie",
+                "isTrue": false
+            }
+        ]
+    },
+    {
+        "question": "Dunyoning eng baland tog'i qaysi?",
+        "answers": [
+            {
+                "key": "Everest",
+                "isTrue": true
+            },
+            {
+                "key": "K2",
+                "isTrue": false
+            },
+            {
+                "key": "Kangchenjunga",
+                "isTrue": false
+            },
+            {
+                "key": "Lhotse",
+                "isTrue": false
+            }
+        ]
+    },
+    {
+        "question": "O'zbekiston poytaxti qaysi shahar?",
+        "answers": [
+            {
+                "key": "Samarqand",
+                "isTrue": false
+            },
+            {
+                "key": "Buxoro",
+                "isTrue": false
+            },
+            {
+                "key": "Toshkent",
+                "isTrue": true
+            },
+            {
+                "key": "Xiva",
+                "isTrue": false
+            }
+        ]
+    },
+    {
+        "question": "Dunyoning eng katta okeani qaysi?",
+        "answers": [
+            {
+                "key": "Atlantika",
+                "isTrue": false
+            },
+            {
+                "key": "Hind",
+                "isTrue": false
+            },
+            {
+                "key": "Tinch",
+                "isTrue": false
+            },
+            {
+                "key": "Arktik",
+                "isTrue": true
+            }
+        ]
+    },
+    {
+        "question": "Dunyoning eng katta qit'asi qaysi?",
+        "answers": [
+            {
+                "key": "Afrika",
+                "isTrue": true
+            },
+            {
+                "key": "Yevropa",
+                "isTrue": false
+            },
+            {
+                "key": "Osiyo",
+                "isTrue": false
+            },
+            {
+                "key": "Avstraliya",
+                "isTrue": false
+            }
+        ]
+    },
+    {
+        "question": "Dunyoning eng katta hayvonlari qaysi?",
+        "answers": [
+            {
+                "key": "Fil",
+                "isTrue": false
+            },
+            {
+                "key": "Kashalot",
+                "isTrue": true
+            },
+            {
+                "key": "Giraffe",
+                "isTrue": false
+            },
+            {
+                "key": "Dinozavr",
+                "isTrue": false
+            }
+        ]
+    },
+    {
+        "question": "Dunyoning eng katta daryosi qaysi?",
+        "answers": [
+            {
+                "key": "Nil",
+                "isTrue": true
+            },
+            {
+                "key": "Amazonka",
+                "isTrue": false
+            },
+            {
+                "key": "Yangtze",
+                "isTrue": false
+            },
+            {
+                "key": "Missisipi",
+                "isTrue": false
+            }
+        ]
+    },
+    {
+        "question": "Dunyoning eng katta shaharlaridan biri qaysi?",
+        "answers": [
+            {
+                "key": "Tokio",
+                "isTrue": true
+            },
+            {
+                "key": "Nyu-York",
+                "isTrue": false
+            },
+            {
+                "key": "London",
+                "isTrue": false
+            },
+            {
+                "key": "Parij",
+                "isTrue": false
+            }
+        ]
+    },
+    {
+        "question": "Dunyoning eng katta oroli qaysi?",
+        "answers": [
+            {
+                "key": "Grinlandiya",
+                "isTrue": true
+            },
+            {
+                "key": "Madagaskar",
+                "isTrue": false
+            },
+            {
+                "key": "Britaniya",
+                "isTrue": false
+            },
+            {
+                "key": "Sumatra",
+                "isTrue": false
+            }
+        ]
+    },
+    {
+        "question": "Dunyoning eng katta davlatlaridan biri qaysi?",
+        "answers": [
+            {
+                "key": "Rossiya",
+                "isTrue": true
+            },
+            {
+                "key": "AQSh",
+                "isTrue": false
+            },
+            {
+                "key": "Xitoy",
+                "isTrue": false
+            },
+            {
+                "key": "Kanada",
+                "isTrue": false
+            }
+        ]
+    }
+]
